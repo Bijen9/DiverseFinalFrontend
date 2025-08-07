@@ -1,9 +1,9 @@
 'use client'
 import Image from "next/image";
 import React, { useState } from "react";
-import img from "@/components/assets/ticketimg.jpg";
-import barcode from "@/components/assets/barcode.png";
-import diverselogo from "@/components/assets/diverselogo.svg";
+import img from "../../../components/assets/ticketimg.jpg";
+import barcode from "../../../components/assets/barcode.png";
+import diverselogo from "../../../components/assets/diverselogo.svg";
 import { Pagination } from "@mantine/core";
 
 const BoughtTicket = () => {

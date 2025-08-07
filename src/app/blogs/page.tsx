@@ -1,12 +1,12 @@
-"use client";
+// "use client";
 
-import React, { useEffect, useState } from "react";
-import { Button } from "@mantine/core";
-import Image from "next/image";
-import BlogsSection from "@/components/BlogsSectionCard";
-import showNotify from "@/utils/notify";
-import { APIGetAllCategory } from "@/api/category";
-import { GetRequest } from "@/plugins/https";
+// import React, { useEffect, useState } from "react";
+// import { Button } from "@mantine/core";
+// import Image from "next/image";
+// import BlogsSection from "@/components/BlogsSectionCard";
+// import showNotify from "@/utils/notify";
+// import { APIGetAllCategory } from "@/api/category";
+// import { GetRequest } from "@/plugins/https";
 
 // Utility to strip HTML tags from description
 function stripHtmlTags(html: string): string {

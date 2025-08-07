@@ -4,8 +4,8 @@ import React, { useEffect, useState } from "react";
 import { Table, Switch, Button, Modal, Pagination } from "@mantine/core";
 import { Edit, Trash2 } from "lucide-react";
 import { useRouter } from "next/navigation";
-import { GetRequest, PatchRequest, DeleteRequest } from "@/plugins/https";
-import showNotify from "@/utils/notify";
+import { GetRequest, PatchRequest, DeleteRequest } from "../plugins/https";
+import showNotify from "../utils/notify";
 import { useDisclosure } from "@mantine/hooks";
 
 type Blog = {

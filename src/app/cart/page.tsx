@@ -14,10 +14,10 @@ import {
 } from '@mantine/core';
 import { Controller, useForm } from 'react-hook-form';
 import { useRouter } from 'next/navigation';
-import { GetRequest } from '@/plugins/https';
-import { APICreatePaymentIntent } from '@/api/cart';
-import showNotify from "@/utils/notify";
-import { APIUpdateOrderStatus } from '@/api/event';
+import { GetRequest } from '../../plugins/https';
+import { APICreatePaymentIntent } from '../../api/cart';
+import showNotify from "../../utils/notify";
+import { APIUpdateOrderStatus } from '../../api/event';
 import { Span } from 'next/dist/trace';
 import { getCookie } from 'cookies-next';
 

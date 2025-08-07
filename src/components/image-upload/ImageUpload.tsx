@@ -11,7 +11,7 @@ import {
 import { useState } from "react";
 import { Controller } from "react-hook-form";
 import Image from "next/image";
-import { handleImageCompression } from "@/components/image-upload/imageCompression";
+// import { handleImageCompression } from "../components/image-upload/imageCompression";
 import { CloudUpload, X } from "lucide-react";
 
 const ImageUpload = ({

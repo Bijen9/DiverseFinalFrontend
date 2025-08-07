@@ -1,9 +1,9 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
-import BlogCard from "@/components/BlogCard";
+import BlogCard from "../components/BlogCard";
 import Link from "next/link";
-import { GetRequest } from "@/plugins/https";
+import { GetRequest } from "../plugins/https";
 import { usePathname } from "next/navigation";
 import {Pagination} from "@mantine/core";
 

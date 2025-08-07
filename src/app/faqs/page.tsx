@@ -10,7 +10,7 @@ import {
   Pagination,
 } from "@mantine/core";
 import { useEffect, useState } from "react";
-import { GetRequest } from "@/plugins/https";
+import { GetRequest } from "../../plugins/https";
 
 export default function FAQSection() {
   const [faqs, setFaqs] = useState<any[]>([]);

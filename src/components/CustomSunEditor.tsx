@@ -1,7 +1,7 @@
 import dynamic from "next/dynamic";
 import React, { FC, useRef } from "react";
 import "suneditor/dist/css/suneditor.min.css";
-import { PostRequest } from "@/plugins/https";
+import { PostRequest } from "../plugins/https";
 import axios from "axios";
 
 interface CustomSunEditorProps {

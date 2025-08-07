@@ -2,7 +2,7 @@
 
 import React, { useEffect, useState } from "react";
 import { Image } from "@mantine/core";
-import { GetRequest } from "@/plugins/https";
+import { GetRequest } from "../../../plugins/https";
 import { useParams } from "next/navigation";
 
 const Blogs = () => {

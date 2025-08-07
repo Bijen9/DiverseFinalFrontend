@@ -1,8 +1,8 @@
 import Image from "next/image";
 import React from "react";
-import img from "@/components/assets/ticketimg.jpg";
-import barcode from "@/components/assets/barcode.png";
-import diverselogo from "@/components/assets/diverselogo.svg";
+import img from "../../../components/assets/ticketimg.jpg";
+import barcode from "../../../components/assets/barcode.png";
+import diverselogo from "../../../components/assets/diverselogo.svg";
 
 const SuccessTicket = () => {
   return (
