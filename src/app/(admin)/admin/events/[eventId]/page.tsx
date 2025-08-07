@@ -2,18 +2,18 @@
 
 import { useCallback, useEffect, useState } from "react";
 import Image from "next/image";
-import { GetRequest, PostRequest, PatchRequest, DeleteRequest } from "@/plugins/https";
+import { GetRequest, PostRequest, PatchRequest, DeleteRequest } from "../../../../../plugins/https";
 import { usePathname, useRouter } from "next/navigation";
-import { handleImageCompression } from "@/components/image-upload/imageCompression";
-import { APIAddVideoInEvent, APIBulkUploadImages, APIDeteteGallery, APIToggleGalleryActiveStatus, APIUpdateEvent } from "@/api/event";
-import showNotify from "@/utils/notify";
+import { handleImageCompression } from "../../../../../components/image-upload/imageCompression";
+import { APIAddVideoInEvent, APIBulkUploadImages, APIDeteteGallery, APIToggleGalleryActiveStatus, APIUpdateEvent } from "../../../../../api/event";
+import showNotify from "../../../../../utils/notify";
 import { Dropzone, MIME_TYPES } from "@mantine/dropzone";
 import { ArrowUpFromLine, Trash2, ToggleLeft, ToggleRight, Edit } from "lucide-react";
 import { Button, Tabs } from "@mantine/core";
 import { Controller, useForm } from "react-hook-form";
-import ImageUpload from "@/components/image-upload/ImageUpload";
-import CustomSunEditor from "@/components/CustomSunEditor";
-import { EventsDTO } from "@/utils/eventsDTO";
+import ImageUpload from "../../../../../components/image-upload/ImageUpload";
+import CustomSunEditor from "../../../../../components/CustomSunEditor";
+import { EventsDTO } from "../../../../../utils/eventsDTO";
 
 type GalleryItem = {
   id: string;

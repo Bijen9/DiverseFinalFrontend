@@ -14,10 +14,10 @@ import {
   Title,
 } from "@mantine/core";
 import { ChevronRight } from "lucide-react";
-import { GetRequest, PatchRequest } from "@/plugins/https";
-import ImageUpload from "@/components/image-upload/ImageUpload";
-import showNotify from "@/utils/notify";
-import CustomSunEditor from "@/components/CustomSunEditor";
+import { GetRequest, PatchRequest } from "../../../../../plugins/https";
+import ImageUpload from "../../../../../components/image-upload/ImageUpload";
+import showNotify from "../../../../../utils/notify";
+import CustomSunEditor from "../../../../../components/CustomSunEditor";
 
 type FormValues = {
   type: "UPDATES" | "ANNOUNCEMENT";

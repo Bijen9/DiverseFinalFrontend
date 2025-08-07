@@ -3,8 +3,8 @@
 import React, { useEffect, useState } from "react";
 import { Plus, Edit, Trash2 } from "lucide-react";
 import { useRouter } from "next/navigation";
-import { GetRequest, DeleteRequest } from "@/plugins/https";
-import showNotify from "@/utils/notify";
+import { GetRequest, DeleteRequest } from "../../../../plugins/https";
+import showNotify from "../../../../utils/notify";
 import { Modal, Button, Pagination } from "@mantine/core";
 import { useDisclosure } from "@mantine/hooks";
 

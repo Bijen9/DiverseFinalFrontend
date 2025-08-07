@@ -15,11 +15,11 @@ import {
   Image,
 } from "@mantine/core";
 import { useForm, Controller } from "react-hook-form";
-import { PostRequest } from "@/plugins/https";
-import ImageUpload from "@/components/image-upload/ImageUpload";
+import { PostRequest } from "../../../../../plugins/https";
+import ImageUpload from "../../../../../components/image-upload/ImageUpload";
 import { useRouter } from "next/navigation";
-import showNotify from "@/utils/notify";
-import CustomSunEditor from "@/components/CustomSunEditor";
+import showNotify from "../../../../../utils/notify";
+import CustomSunEditor from "../../../../../components/CustomSunEditor";
 
 
 type FormValues = {

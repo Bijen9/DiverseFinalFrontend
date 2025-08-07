@@ -2,18 +2,18 @@
 import { useEffect, useState } from "react";
 import { Stepper, Button, Group } from "@mantine/core";
 import { useMediaQuery } from "@mantine/hooks";
-import CreateEventForm from "@/components/CreateEventsForms/create-event/page";
-import CreateTicket from "@/components/CreateEventsForms/create-ticket/page";
-import CreateReviewPublish from "@/components/CreateEventsForms/create-review-publish/page";
+import CreateEventForm from "../../../../../../components/CreateEventsForms/create-event/page";
+import CreateTicket from "../../../../../../components/CreateEventsForms/create-ticket/page";
+import CreateReviewPublish from "../../../../../../components/CreateEventsForms/create-review-publish/page";
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 import { useForm } from "react-hook-form";
-import { APIAddEvents, APIGetSingleEvent, APIUpdateEvent } from "@/api/event";
-import { EventsDTO } from "@/utils/eventsDTO";
-import showNotify from "@/utils/notify";
+import { APIAddEvents, APIGetSingleEvent, APIUpdateEvent } from "../../../../../../api/event";
+import { EventsDTO } from "../../../../../../utils/eventsDTO";
+import showNotify from "../../../../../../utils/notify";
 import {useParams, useRouter} from "next/navigation";
 import { parseISO } from "date-fns";
-import { GetRequest } from "@/plugins/https";
+import { GetRequest } from "../../../../../../plugins/https";
 
 
 

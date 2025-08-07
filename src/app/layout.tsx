@@ -55,14 +55,17 @@ export default function RootLayout({
           <div className='flex flex-col min-h-screen'>
 
           {!isAdmin && <Header />}
-          <main className='flex-grow'> 
+          <main className='flex-grow '> 
 
           {children}
           </main>
           {!isAdmin && (
             <>
               <WhatsAppButton />
-              <Footer />
+             
+
+              <Footer  />
+              
             </>
           )}
           </div>

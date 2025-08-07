@@ -4,9 +4,9 @@ import Link from "next/link";
 import { useEffect } from "react";
 import { useSearchParams, useRouter } from "next/navigation";
 import { Controller, useForm } from "react-hook-form";
-import { PostRequest } from "@/plugins/https"; 
-import showNotify from "@/utils/notify";
-import CustomSunEditor from "@/components/CustomSunEditor";
+import { PostRequest } from "../../../../../plugins/https"; 
+import showNotify from "../../../../../utils/notify";
+import CustomSunEditor from "../../../../../components/CustomSunEditor";
 
 type FormData = {
   Question: string;

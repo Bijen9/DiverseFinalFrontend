@@ -4,10 +4,10 @@ import { ChevronRight } from 'lucide-react';
 import Link from 'next/link';
 import React, { useState, useEffect } from 'react';
 import { Controller, useForm } from 'react-hook-form';
-import { PostRequest, GetRequest } from '@/plugins/https';
-import showNotify from '@/utils/notify';
+import { PostRequest, GetRequest } from '../../../../../../plugins/https';
+import showNotify from '../../../../../../utils/notify';
 import { useRouter } from 'next/navigation';
-import ImageUpload from '@/components/image-upload/ImageUpload';
+import ImageUpload from '../../../../../../components/image-upload/ImageUpload';
 
 type FormData = {
   imageTitle: string;

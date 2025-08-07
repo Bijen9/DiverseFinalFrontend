@@ -6,7 +6,7 @@ import { Controller } from "react-hook-form";
 import { Button, Select } from "@mantine/core";
 import Image from "next/image";
 import bartika from "@/components/assets/bartikarai.svg";
-import { APIGetAllCategory } from "@/api/category";
+import { APIGetAllCategory } from "../../../api/category";
 
 const FormInput = ({
   label,

@@ -5,10 +5,10 @@ import { useForm, Controller } from "react-hook-form";
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 import { useSearchParams } from "next/navigation";
-import { PostRequest, GetRequest } from "@/plugins/https";
-import ImageUpload from "@/components/image-upload/ImageUpload";
-import CustomSunEditor from "@/components/CustomSunEditor";
-import showNotify from "@/utils/notify";
+import { PostRequest, GetRequest } from "../../../../../plugins/https";
+import ImageUpload from "../../../../../components/image-upload/ImageUpload";
+import CustomSunEditor from "../../../../../components/CustomSunEditor";
+import showNotify from "../../../../../utils/notify";
 import { useRouter } from "next/navigation";
 import { Button } from "@mantine/core";
 

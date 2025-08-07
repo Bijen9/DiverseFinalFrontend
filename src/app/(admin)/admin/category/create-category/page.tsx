@@ -4,9 +4,9 @@ import React from "react";
 import { useForm, Controller } from "react-hook-form";
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
-import { PostRequest } from "@/plugins/https";
-import { CategoryDTO } from "@/utils/categoryDTO";
-import showNotify from "@/utils/notify";
+import { PostRequest } from "../../../../../plugins/https";
+import { CategoryDTO } from "../../../../../utils/categoryDTO";
+import showNotify from "../../../../../utils/notify";
 import { useRouter } from "next/navigation";
 type CategoryFormData = {
   category: string;

@@ -4,9 +4,9 @@ import React, { useEffect, useRef, useState } from "react";
 import { Controller } from "react-hook-form";
 import { format } from "date-fns";
 import { useRouter } from "next/navigation";
-import ImageUpload from "@/components/image-upload/ImageUpload";
+import ImageUpload from "../../../components/image-upload/ImageUpload";
 import { DatePickerInput } from "@mantine/dates";
-import CustomSunEditor from "@/components/CustomSunEditor";
+import CustomSunEditor from "../../../components/CustomSunEditor";
 import { Control, UseFormTrigger, UseFormGetValues, UseFormWatch, FieldErrors, UseFormSetValue, UseFormHandleSubmit } from "react-hook-form";
 
 

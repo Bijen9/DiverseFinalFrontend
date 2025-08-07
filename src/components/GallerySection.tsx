@@ -139,7 +139,7 @@ const videoId = isVideo && selectedImage
   }, {} as CategoryGroup);
 
   return (
-    <section className="mb-12 w-full max-w-[87vw] mx-auto relative z-0">
+    <section className="pb-4 w-full max-w-[87vw] mx-auto relative z-0">
       {isGalleryPage ? (
         <>
           <div className="relative mb-6 px-4 flex items-center justify-center">

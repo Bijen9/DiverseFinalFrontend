@@ -2,8 +2,8 @@ import Image from 'next/image';
 
 export default function AboutPage() {
   return (
-    <main className="min-h-screen bg-[#F3F3F3] mt-[6rem] ">
-      <div className="max-w-7xl mx-auto px-6 ">
+    <main className="min-h-screen bg-[#F3F3F3]  ">
+      <div className="max-w-7xl mx-auto px-6 pt-[6rem]">
         {/* About Us Header */}
         <div className="text-center mb-16">
           <h1 className="sm:text-4xl font-bold font-body mb-4  text-3xl">About Us</h1>

@@ -4,10 +4,10 @@ import React, { useEffect, useState } from "react";
 import { Table, Button, Badge, Modal, Pagination, Switch } from "@mantine/core";
 import { Edit, Trash2 } from "lucide-react";
 import { useRouter } from "next/navigation";
-import { GetRequest, DeleteRequest, PatchRequest } from "@/plugins/https";
-import showNotify from "@/utils/notify";
+import { GetRequest, DeleteRequest, PatchRequest } from "../../../../plugins/https";
+import showNotify from "../../../../utils/notify";
 import { useDisclosure } from "@mantine/hooks";
-import PaginationField from "@/components/pagination"; // Adjust path if needed
+import PaginationField from "../../../../components/pagination"; // Adjust path if needed
 
 
 const UpdatesPage = () => {

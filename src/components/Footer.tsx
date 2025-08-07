@@ -12,8 +12,8 @@ import ktmbeesLogo from "@/public/ktmbees.svg";
 
 const Footer: React.FC = () => {
   return (
-    <div className="mt-[70px]">
-      <footer className="bg-white py-8 font-sans">
+    <div className="bg-[#F3F3F3]">
+      <footer className="mt-[70px] bg-white py-8 font-sans ">
         <div className="max-w-[87vw] mx-auto px-4 sm:px-6 md:px-1 ">
           {/* Top Section */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-y-6 gap-x-10 w-full mb-6">

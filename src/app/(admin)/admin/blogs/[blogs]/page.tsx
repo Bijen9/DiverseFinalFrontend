@@ -1,14 +1,14 @@
 "use client";
 
-import { PatchRequest, GetRequest } from "@/plugins/https";
+import { PatchRequest, GetRequest } from "../../../../../plugins/https";
 import React, { useEffect, useState } from "react";
 import { useForm, Controller } from "react-hook-form";
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 import { useRouter,useParams } from "next/navigation";
-import showNotify from "@/utils/notify";
-import ImageUpload from "@/components/image-upload/ImageUpload";
-import CustomSunEditor from "@/components/CustomSunEditor";
+import showNotify from "../../../../../utils/notify";
+import ImageUpload from "../../../../../components/image-upload/ImageUpload";
+import CustomSunEditor from "../../../../../components/CustomSunEditor";
 
 type ImagePreview = {
   name: string;

@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import { GoogleLogin } from "./GoogleLogin";
 import { getCookie } from "cookies-next";
 import Image from "next/image";
-import fallback from "../components/assets/hero-fallback.jpg";
+// import fallback from "/hero-fallback.jpg";
 import { CornerDownLeft } from "lucide-react";
 import Link from "next/link";
 import { cn } from "../lib/utils";
@@ -32,7 +32,7 @@ export function Hero({ onExploreClick }: HeroProps) {
       if (!hasLoadedVideo.current) {
         setVideoFailed(true);
       }
-    }, 15000);
+    }, 25000);
     return () => clearTimeout(timeout);
   }, []);
 
@@ -52,13 +52,16 @@ export function Hero({ onExploreClick }: HeroProps) {
           autoPlay
           loop
           onError={() => setVideoFailed(true)}
-          onLoadedData={() => (hasLoadedVideo.current = true)}
+          onCanPlayThrough={() => {
+    hasLoadedVideo.current = true;
+    setVideoFailed(false);
+  }}
         >
           <source src={videosrc} type="video/mp4" />
         </video>
       ) : (
         <Image
-          src={fallback}
+          src={"/hero-fallback.jpg"}
           alt="Hero Fallback"
           fill
           className="object-cover z-0"

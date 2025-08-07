@@ -3,9 +3,9 @@
 import React, { useEffect, useState } from "react";
 import { useParams, useRouter } from "next/navigation";
 import { useForm, Controller } from "react-hook-form";
-import { GetRequest, PatchRequest } from "@/plugins/https";
-import showNotify from "@/utils/notify";
-import CustomSunEditor from "@/components/CustomSunEditor";
+import { GetRequest, PatchRequest } from "../../../../../plugins/https";
+import showNotify from "../../../../../utils/notify";
+import CustomSunEditor from "../../../../../components/CustomSunEditor";
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 

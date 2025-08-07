@@ -2,8 +2,8 @@
 
 import { useEffect, useState } from 'react';
 import { Table } from '@mantine/core';
-import { GetRequest } from '@/plugins/https';
-import showNotify from "@/utils/notify";
+import { GetRequest } from '../../../../plugins/https';
+import showNotify from "../../../../utils/notify";
 
 type User = {
   id: string;

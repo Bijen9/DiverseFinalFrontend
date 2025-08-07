@@ -15,7 +15,7 @@ import {
   Stack,
   SimpleGrid,
 } from "@mantine/core";
-import ImageUpload from "@/components/image-upload/ImageUpload";
+import ImageUpload from "../../../../../components/image-upload/ImageUpload";
 
 type FormValues = {
   event: string;

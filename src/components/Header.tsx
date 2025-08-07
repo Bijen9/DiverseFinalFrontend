@@ -56,7 +56,7 @@ export function Header() {
 
   // Determine background color for header
   const getHeaderBackground = () => {
-    if (isScrolled) return "bg-background/80 backdrop-blur-md shadow-sm ";
+    if (isScrolled) return "bg-white/80 backdrop-blur-md shadow-sm ";
     if (isOnLightBackground) return "bg-white/80 backdrop-blur-md shadow-sm";
     return "bg-transparent";
   };

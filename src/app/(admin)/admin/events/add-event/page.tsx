@@ -2,15 +2,15 @@
 import { useState } from "react";
 import { Stepper, Button, Group } from "@mantine/core";
 import { useMediaQuery } from "@mantine/hooks";
-import CreateEventForm from "@/components/CreateEventsForms/create-event/page";
-import CreateTicket from "@/components/CreateEventsForms/create-ticket/page";
-import CreateReviewPublish from "@/components/CreateEventsForms/create-review-publish/page";
+import CreateEventForm from "../../../../../components/CreateEventsForms/create-event/page";
+import CreateTicket from "../../../../../components/CreateEventsForms/create-ticket/page";
+import CreateReviewPublish from "../../../../../components/CreateEventsForms/create-review-publish/page";
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 import { useForm } from "react-hook-form";
-import { APIAddEvents } from "@/api/event";
-import { EventsDTO } from "@/utils/eventsDTO";
-import showNotify from "@/utils/notify";
+import { APIAddEvents } from "../../../../../api/event";
+import { EventsDTO } from "../../../../../utils/eventsDTO";
+import showNotify from "../../../../../utils/notify";
 import { useRouter } from "next/navigation";
 
 const EventStepper = () => {
@@ -208,7 +208,7 @@ const EventStepper = () => {
             Events
           </Link>
           <ChevronRight size={20} className="mx-1" />
-          <span className="text-gray-800 truncate font-semibold">
+          <span className="text-gray-800 truncate font-semibold cursor-pointer">
           Create New Event
         </span>
         </div>

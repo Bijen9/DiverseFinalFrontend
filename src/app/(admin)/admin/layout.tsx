@@ -4,15 +4,15 @@ import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
 import Image, { StaticImageData } from 'next/image';
-import Logo from '@/components/assets/diverselogoblack.svg';
-import events from '@/components/assets/events.svg';
-import ticket from '@/components/assets/ticket.svg';
-import blogs from '@/components/assets/blog.svg';
-import updates from '@/components/assets/updates.svg';
-import category from '@/components/assets/category.svg';
-import gallery from '@/components/assets/gallery.svg';
-import faqs from '@/components/assets/faq.svg';
-import customers from '@/components/assets/customers.svg';
+import Logo from '../../../components/assets/diverselogoblack.svg';
+import events from '../../../components/assets/events.svg';
+import ticket from '../../../components/assets/ticket.svg';
+import blogs from '../../../components/assets/blog.svg';
+import updates from '../../../components/assets/updates.svg';
+import category from '../../../components/assets/category.svg';
+import gallery from '../../../components/assets/gallery.svg';
+import faqs from '../../../components/assets/faq.svg';
+import customers from '../../../components/assets/customers.svg';
 
 import { deleteCookie, getCookie } from 'cookies-next';
 import {
@@ -28,7 +28,7 @@ import {
   LucideIcon,
 } from 'lucide-react';
 import { Image as ImageIcon } from 'lucide-react';
-import showNotify from '@/utils/notify';
+import showNotify from '../../../utils/notify';
 import Head from 'next/head';
 
 interface NavigationItem {
@@ -109,7 +109,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
 
           {/* Navigation Links */}
           <nav>
-            <ul className="space-y-2 list-none">
+            <ul className="space-y-2 !list-none">
               {navigationItems.map((item) => {
                 const IconComponent = item.icon;
                 const isActive = pathname === item.href;
@@ -117,7 +117,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
                   <li key={item.name}>
                     <Link
                       href={item.href}
-                      className={`w-full flex py-3 px-4 rounded-lg transition-all duration-200 ${
+                      className={`w-full flex py-3 px-4 rounded-lg transition-all duration-200 list-none ${
                         isActive
                           ? 'bg-green-50 text-green-700 font-semibold border-l-4 border-green-500 shadow-sm'
                           : 'text-gray-600 hover:bg-gray-50 hover:text-gray-800'
@@ -154,7 +154,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
         {/* User Info & Logout */}
         <div className="p-6 border-t border-gray-100 h-50">
           <button
-            className="w-full flex items-center justify-center py-3 px-4 rounded-lg bg-gray-100 text-gray-700 hover:bg-gray-200 transition-colors font-medium"
+            className="w-full flex items-center justify-center cursor-pointer py-3 px-4 rounded-lg bg-gray-100 text-gray-700 hover:bg-gray-200 transition-colors font-medium"
             onClick={() => {
               deleteCookie('token');
               showNotify('success', 'Logged out successfully');

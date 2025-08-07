@@ -5,9 +5,9 @@ import { Plus, Edit } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { useDisclosure } from "@mantine/hooks";
 import { Button, Modal, Pagination, Switch } from "@mantine/core";
-import { DeleteRequest, GetRequest } from "@/plugins/https";
-import { APIGetEvents, APIGetPastEvents } from "@/api/event";
-import showNotify from "@/utils/notify";
+import { DeleteRequest, GetRequest } from "../../../../plugins/https";
+import { APIGetEvents, APIGetPastEvents } from "../../../../api/event";
+import showNotify from "../../../../utils/notify";
 
 const EventItem = ({ event, isPastEvent, getEvents,getPastEvents }: any) => {
   const [deleteId, setDeleteId] = useState<string | null>(null);
@@ -83,7 +83,7 @@ const EventItem = ({ event, isPastEvent, getEvents,getPastEvents }: any) => {
         {!isPastEvent && (
           <div className="flex items-center space-x-3">
             <button
-              className="flex items-center space-x-2 px-4 py-2 rounded-md bg-gray-100 hover:bg-gray-200 transition-colors text-gray-700"
+              className="flex items-center space-x-2 px-4 py-2 cursor-pointer rounded-md bg-gray-100 hover:bg-gray-200 transition-colors text-gray-700"
               onClick={() =>
                 router.push(`/admin/events/edit-event/${event?.id}`)
               }
@@ -183,7 +183,7 @@ const EventsComponent = () => {
         <h1 className="text-3xl font-bold font-body text-black">Events</h1>
         <button
           onClick={handleCreateEventButton}
-          className="bg-green-500 text-white px-6 py-3 rounded-lg hover:bg-green-600 transition-colors flex items-center font-medium shadow-sm"
+          className="bg-green-500 text-white px-6 py-3 cursor-pointer rounded-lg hover:bg-green-600 transition-colors flex items-center font-medium shadow-sm"
         >
           <Plus size={20} className="mr-2" />
           Create new Event

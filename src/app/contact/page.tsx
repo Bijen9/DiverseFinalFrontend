@@ -2,12 +2,12 @@
 
 import React, { useState } from "react";
 import { Mail, MessageCircle } from "lucide-react";
-import Logo from "@/components/assets/recaptcha-icon.svg";
+import Logo from "../../components/assets/recaptcha-icon.svg";
 import Image from "next/image";
-import email from "@/components/assets/email.svg";
-import whatsapp from "@/components/assets/whatsapp.svg";
+import email from "../../components/assets/email.svg";
+import whatsapp from "../../components/assets/whatsapp.svg";
 import emailjs from "@emailjs/browser";
-import showNotify from "@/utils/notify";
+import showNotify from "../../utils/notify";
 
 const ContactPage: React.FC = () => {
   const [formData, setFormData] = useState({
@@ -215,11 +215,11 @@ const ContactPage: React.FC = () => {
                 </div>
               </div>
 
-              <div className="mt-10">
+              <div className="mt-8">
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className={`w-sm py-2.5 px-4 rounded-md font-medium text-white transition-colors ${
+                  className={`w-[80px] py-2.5 px-4 cursor-pointer rounded-md font-medium text-white transition-colors ${
                     isSubmitting
                       ? "bg-green-300 cursor-not-allowed"
                       : "bg-green-500 hover:bg-green-600"

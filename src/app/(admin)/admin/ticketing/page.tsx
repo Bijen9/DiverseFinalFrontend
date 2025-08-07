@@ -2,7 +2,7 @@
 
 import React, { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
-import { GetRequest } from "@/plugins/https";
+import { GetRequest } from "../../../../plugins/https";
 import { Pagination } from "@mantine/core";
 import Image from "next/image";
 

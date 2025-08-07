@@ -2,8 +2,8 @@
 import React from 'react';
 import { Plus, FileText, Table } from 'lucide-react';
 import { useRouter } from 'next/navigation';
-import TableContent from '@/components/Table';
-import PaginationField from '@/components/pagination';
+import TableContent from '../../../../components/Table';
+import PaginationField from '../../../../components/pagination';
 
 const BlogsComponent = () => {
   const router = useRouter()

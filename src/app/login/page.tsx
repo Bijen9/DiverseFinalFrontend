@@ -3,8 +3,8 @@ import { useRouter } from "next/navigation";
 import { useForm, Controller, SubmitHandler, set } from "react-hook-form";
 import { TextInput } from "@mantine/core";
 import { setCookie } from "cookies-next";
-import { ApiLogin } from "@/api/Login";
-import showNotify from "@/utils/notify";
+import { ApiLogin } from "../../api/Login";
+import showNotify from "../../utils/notify";
 interface LoginForm {
     email: string;
     password: string;
@@ -51,8 +51,8 @@ const AdminLogin = () => {
     };
 
     return (
-        <div className="flex items-center justify-center mt-28 ">
-            <div className="w-full max-w-md p-8">
+        <div className="w-screen bg-[#efeeee] flex items-center justify-center  pt-28 ">
+            <div className="w-full max-w-md p-8 ">
                 <h2 className="text-2xl font-bold text-center">
                     Login To Diverse Creations
                 </h2>
@@ -62,7 +62,7 @@ const AdminLogin = () => {
                 )}
 
                 <form onSubmit={handleSubmit(handleLogin)}>
-                    <div className="mt-4">
+                    <div className="mt-4 border-[#efeeee]">
                         <Controller
                             name="email"
                             control={control}
@@ -73,7 +73,7 @@ const AdminLogin = () => {
                                     type="email"
                                     id="username"
                                     {...field}
-                                    className="w-full px-4 py-2 border rounded "
+                                    className="w-full px-4 py-2 border  rounded "
                                     placeholder="Enter your username"
                                 />
                             )}
@@ -110,7 +110,7 @@ const AdminLogin = () => {
 
                     <button
                         type="submit"
-                        className="w-full px-4 py-2 text-white bg-blue-500 rounded "
+                        className="w-full px-4 py-2 mt-4 text-white cursor-pointer bg-blue-500 rounded "
                     >
                         Login
                     </button>
